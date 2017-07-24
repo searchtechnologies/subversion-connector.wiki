@@ -1,0 +1,7 @@
+===Building the Components===
+In [https://search-tech.atlassian.net/wiki/ Aspire] we use [https://maven.apache.org/ Maven] as our build tool, so it's simply a matter of using the Maven command:
+
+  mvn clean install
+
+As of version 2.2, all of Aspire is built using Java 7, so you should use this version of Java when building the scanner.
+From version 3.1, java 8 should be used.
